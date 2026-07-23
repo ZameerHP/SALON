@@ -15,9 +15,9 @@ export default function Home() {
         {/* Scene 1: Hero */}
         <section className="h-screen w-full flex flex-col justify-center items-center px-6 text-center pointer-events-auto snap-start relative z-10">
           <div className="max-w-4xl pt-20">
-            <TextReveal as="h1" className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-white mb-6 drop-shadow-[0_0_80px_rgba(212,175,55,0.8)]">
+            <TextReveal as="h1" className="text-5xl md:text-7xl lg:text-8xl font-bold tracking-tighter text-white mb-6">
               Luxury Grooming.<br />
-              <span className="text-[var(--color-sajjad-gold)] drop-shadow-[0_0_40px_rgba(212,175,55,1)]">Perfected Every Day.</span>
+              <span className="text-[var(--color-sajjad-gold)]">Perfected Every Day.</span>
             </TextReveal>
             <TextReveal as="p" delay={0.2} className="text-lg md:text-xl text-white/80 font-light max-w-2xl mx-auto mb-12 leading-relaxed">
               Welcome to Sajjad Hair Saloon, where precision haircuts, expert grooming, and premium service create an unforgettable experience.
